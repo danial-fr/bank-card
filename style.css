@@ -1,0 +1,551 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Times New Roman', Times, serif;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, rgb(27, 26, 26), rgb(47, 47, 47));
+}
+
+/* container-box */
+.container-box {
+
+    width: 350px;
+    height: 230px;
+    perspective: 1000px;
+}
+
+/* card */
+
+.card {
+
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    transform-style: preserve-3d;
+    transition: transform 1.2s;
+    cursor: pointer;
+}
+
+.container-box:hover .card {
+
+    transform: rotateY(180deg);
+}
+
+/*card-side*/
+
+.card-side {
+
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    color: white;
+    overflow: hidden;
+}
+
+/* card-front */
+
+.card-front {
+
+    background: linear-gradient(145deg, rgb(21, 29, 52), rgb(60, 60, 91));
+}
+
+/* logo-bank */
+
+.logo-bank-container {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* logo-bank-home */
+
+.logo-bank-home {
+
+    margin-left: 0.8rem;
+    font-size: 0.9rem;
+    display: inline-flex;
+    gap: 0.1rem;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, white, rgb(186, 186, 230));
+    background-clip: text;
+    color: transparent;
+}
+
+/* home */
+
+.home {
+
+    background: linear-gradient(45deg, white, rgb(186, 186, 230));
+    background-clip: text;
+    color: transparent;
+    font-size: 0.9rem;
+}
+
+/* logo-title */
+
+.logo-title {
+
+    margin-right: 0.8rem;
+    font-size: 1.4rem;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+/* cheap-container */
+
+.chip-container {
+
+    display: flex;
+    margin-top: 0.8rem;
+    margin-left: 0.9rem;
+    gap: 0.5rem;
+}
+
+/* chip */
+
+.chip {
+
+    width: 50px;
+    object-fit: cover;
+}
+
+/* chip-icon */
+
+.chip-icon {
+
+    margin-top: 0.7rem;
+    font-size: 1.3rem;
+    transform: rotate(50deg);
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+/* number-Account */
+
+.number-Account {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 1.4rem;
+}
+
+/* number-phone */
+
+.number-phone {
+
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+/* cvv-date */
+
+.cvv-date {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.8rem;
+}
+
+/* cvv-codeing */
+
+.cvv-codeing {
+
+    margin-left: 1rem;
+    text-align: center;
+}
+
+/* title-cvv */
+
+.title-cvv {
+
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+}
+
+/* password-cvv */
+
+.password-cvv {
+
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    font-size: 0.9rem;
+
+}
+
+/* exp-data */
+
+.exp-data {
+
+    margin-right: 1rem;
+    text-align: center;
+
+}
+
+/* exp-title */
+
+.exp-title {
+
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+}
+
+/* date-title */
+
+.date-title {
+
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    font-size: 0.9rem;
+}
+
+/* ****** finish front card ****** */
+
+/* card-back */
+
+.card-back {
+
+    background: linear-gradient(145deg, rgb(19, 38, 94), rgb(60, 60, 91));
+    display: flex;
+    flex-direction: column;
+    transform: rotateY(180deg);
+}
+
+/* tarnama-container */
+
+.tarnama-container {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.8rem;
+}
+
+/* tarnama-title */
+
+.tarnama-title {
+
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    margin-left: 0.6rem;
+}
+
+/* support */
+
+.support {
+
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    margin-right: 0.6rem;
+}
+
+/* meghnatisi */
+
+.meghnatisi {
+
+    width: 100%;
+    height: 23%;
+    margin-top: 1rem;
+    background-color: black;
+}
+
+/* dove */
+
+.dove {
+
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    font-weight: bold;
+    margin-left: 0.6rem;
+    background: linear-gradient(50deg, rgb(244, 244, 244), gray);
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+/* user-container */
+
+.user-container {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+}
+
+/* para */
+
+.para {
+
+    font-size: 0.8rem;
+    line-height: 1.5rem;
+    margin-left: 0.5rem;
+    font-weight: bold;
+}
+
+/* icon-earth */
+
+.icon-earth {
+
+    font-size: 3.5rem;
+    margin-right: 1rem;
+    transform: translateY(-30px);
+    background-image: linear-gradient(145deg, rgb(207, 178, 14), rgb(174, 152, 23));
+    color: transparent;
+    background-clip: text;
+}
+
+/* responsive */
+
+@media screen and (min-width: 768px) {
+
+    .container-box {
+
+        width: 360px;
+        height: 230px;
+    }
+
+    .logo-bank-home {
+
+        font-size: 1.1rem;
+    }
+
+    /* home */
+
+    .home {
+
+        font-size: 1rem;
+    }
+
+    /* logo-title */
+
+    .logo-title {
+
+        font-size: 1.5rem;
+    }
+
+    /* chip */
+
+    .chip {
+
+        width: 52px;
+        object-fit: cover;
+    }
+
+    /* chip-icon */
+
+    .chip-icon {
+
+        font-size: 1.4rem;
+    }
+
+    /* number-phone */
+
+    .number-phone {
+
+        font-size: 1.3rem;
+    }
+
+    /* title-cvv */
+
+    .title-cvv {
+
+        font-size: 1.1rem;
+    }
+
+    /* password-cvv */
+
+    .password-cvv {
+
+        font-size: 1rem;
+    }
+
+    /* exp-title */
+
+    .exp-title {
+
+        font-size: 1.1rem;
+    }
+
+    /* date-title */
+
+    .date-title {
+
+        font-size: 1rem;
+    }
+
+    .tarnama-title {
+
+    font-size: 0.9rem;
+
+}
+
+/* support */
+
+.support {
+
+    font-size: 0.9rem;
+}
+
+
+/* dove */
+
+.dove {
+
+    font-size: 1.3rem;
+}
+
+/* para */
+
+.para {
+
+    font-size: 0.9rem;
+}
+
+/* icon-earth */
+
+.icon-earth {
+
+    font-size: 3.6rem;
+}
+
+}
+
+/* Responsive laptop */
+
+@media screen and (min-width: 1024px) {
+
+    .container-box {
+
+        width: 400px;
+        height: 240px;
+    }
+
+    .logo-bank-home {
+
+        font-size: 1.2rem;
+    }
+
+    /* home */
+
+    .home {
+
+        font-size: 1.1rem;
+    }
+
+    /* logo-title */
+
+    .logo-title {
+
+        font-size: 1.6rem;
+    }
+
+    /* chip */
+
+    .chip {
+
+        width: 54px;
+        object-fit: cover;
+    }
+
+    /* chip-icon */
+
+    .chip-icon {
+
+        font-size: 1.5rem;
+    }
+
+    /* number-phone */
+
+    .number-phone {
+
+        font-size: 1.4rem;
+    }
+
+    /* title-cvv */
+
+    .title-cvv {
+
+        font-size: 1.2rem;
+    }
+
+    /* password-cvv */
+
+    .password-cvv {
+
+        font-size: 1.1rem;
+    }
+
+    /* exp-title */
+
+    .exp-title {
+
+        font-size: 1.2rem;
+    }
+
+    /* date-title */
+
+    .date-title {
+
+        font-size: 1.2rem;
+    }
+
+    .tarnama-title {
+
+    font-size: 1rem;
+
+}
+
+/* support */
+
+.support {
+
+    font-size: 1rem;
+}
+
+
+/* dove */
+
+.dove {
+
+    font-size: 1.4rem;
+}
+
+/* para */
+
+.para {
+
+    font-size: 1rem;
+}
+
+/* icon-earth */
+
+.icon-earth {
+
+    font-size: 3.7rem;
+}
+
+}
